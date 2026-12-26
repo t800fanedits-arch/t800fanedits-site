@@ -37,14 +37,16 @@
         <div class="md:col-span-8 lg:col-span-9 flex flex-col">
           <div class="flex flex-wrap items-center gap-2 mb-3">
             <span class="text-[11px] uppercase tracking-[0.16em] px-2.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-300">2026 Release</span>
-            <span class="text-[11px] uppercase tracking-[0.12em] px-2.5 py-1 rounded-full bg-zinc-900 border border-[#1f1f27] text-zinc-300">4K Dolby Vision &bull; Dolby Atmos 7.1.4</span>
+            <span class="text-[11px] uppercase tracking-[0.12em] px-2.5 py-1 rounded-full bg-zinc-900 border border-[#1f1f27] text-zinc-300">4K HDR10 &bull; Dolby Atmos 7.1.4</span>
+            <span class="text-[11px] uppercase tracking-[0.12em] px-2.5 py-1 rounded-full bg-zinc-900 border border-[#1f1f27] text-zinc-400">130 min (was 143 min)</span>
           </div>
 
-          <h1 class="text-3xl md:text-5xl font-bold tracking-tight text-white mb-4">
+          <h1 class="text-3xl md:text-5xl font-bold tracking-tight text-white mb-2">
             The Avengers: Infinity Dawn
           </h1>
+          <p class="text-sm italic text-cyan-300/90 mb-4">Every end has a beginning.</p>
           <p class="text-base text-zinc-400 leading-relaxed max-w-3xl mb-6">
-            A darker, more focused restructuring of <em>The Avengers</em> (2012) stripping away bathos and quips, restoring deleted scenes (including Steve Rogers' New York isolation), and weaving in expanded MCU orchestral motifs.
+            When an unexpected extraterrestrial threat emerges to endanger global security, Nick Fury, Director of S.H.I.E.L.D., is forced to initiate an unsanctioned recruitment protocol. Earth's fractured heroes must put aside ideological divides and personal grief to stand as a unified defense before an ancient cosmic weapon fractures civilization permanently.
           </p>
 
           <!-- Uniform 4-Box Hero Stat Grid -->
@@ -72,7 +74,8 @@
             <a href="https://www.reddit.com/r/fanedits/comments/1yic907/the_avengers_infinity_dawn_2026/" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg border border-[#1f1f27] bg-[#0d0d11] text-zinc-300 hover:border-cyan-500/40 hover:text-white transition-colors">Reddit Thread &nearr;</a>
             <a href="https://fanedit.org/forums/threads/the-avengers-infinity-dawn-2026.38492/#post-478652" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg border border-[#1f1f27] bg-[#0d0d11] text-zinc-300 hover:border-cyan-500/40 hover:text-white transition-colors">Fanedit.org &nearr;</a>
             <a href="https://www.moviesremastered.com/movieinfo.php?id=12387" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg border border-[#1f1f27] bg-[#0d0d11] text-zinc-300 hover:border-cyan-500/40 hover:text-white transition-colors">Movies Remastered &nearr;</a>
-            <a href="https://drive.google.com/drive/folders/1-cxFn06jF1-08C6vPKgY61TZfwxFvst4" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-cyan-500/15 border border-cyan-500/40 text-cyan-200 hover:bg-cyan-500/25 transition-colors font-medium">Download Art &amp; Metadata Pack &nearr;</a>
+            <a href="https://drive.google.com/drive/folders/1-cxFn06jF1-08C6vPKgY61TZfwxFvst4?usp=sharing" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-cyan-500/15 border border-cyan-500/40 text-cyan-200 hover:bg-cyan-500/25 transition-colors font-medium">Download Art &amp; Metadata Pack &nearr;</a>
+            <a href="mailto:t800fanedits@gmail.com?subject=avengers%20infinity%20dawn" class="px-4 py-2 rounded-lg border border-[#1f1f27] bg-[#0d0d11] text-zinc-300 hover:border-zinc-500 hover:text-white transition-colors">Email Auto-Response</a>
           </div>
         </div>
       </div>
@@ -84,6 +87,7 @@
     <div class="max-w-6xl mx-auto px-6 flex gap-6 overflow-x-auto text-xs uppercase tracking-[0.16em]">
       <button onclick="switchTab('overview')" id="btn-overview" class="tab-btn py-4 border-b-2 border-cyan-400 text-white font-semibold whitespace-nowrap">Overview</button>
       <button onclick="switchTab('specs')" id="btn-specs" class="tab-btn py-4 border-b-2 border-transparent text-zinc-400 hover:text-white whitespace-nowrap">Specs &amp; Sources</button>
+      <button onclick="switchTab('score')" id="btn-score" class="tab-btn py-4 border-b-2 border-transparent text-zinc-400 hover:text-white whitespace-nowrap">Rescore List (24)</button>
       <button onclick="switchTab('notes')" id="btn-notes" class="tab-btn py-4 border-b-2 border-transparent text-zinc-400 hover:text-white whitespace-nowrap">Change Notes</button>
       <button onclick="switchTab('clips')" id="btn-clips" class="tab-btn py-4 border-b-2 border-transparent text-zinc-400 hover:text-white whitespace-nowrap">Clips &amp; Reviews</button>
     </div>
@@ -92,58 +96,182 @@
   <!-- Tab Panels -->
   <main class="flex-1 max-w-6xl w-full mx-auto px-6 py-12">
 
-    <!-- Overview -->
+    <!-- Overview Tab -->
     <div id="tab-overview" class="tab-panel space-y-6">
-      <div class="bg-[#0d0d11] border border-[#1f1f27] rounded-2xl p-6 md:p-8">
-        <h2 class="text-lg font-semibold text-white mb-4">Project Overview</h2>
-        <p class="text-sm text-zinc-400 leading-relaxed mb-4">
-          <em>The Avengers: Infinity Dawn</em> reshapes the 2012 theatrical ensemble into a cohesive, grounded sci-fi epic that bridges Phase 1 into the heavier stakes of <em>The Winter Soldier</em>, <em>Age of Ultron</em>, and <em>Infinity War</em>.
-        </p>
-        <p class="text-sm text-zinc-400 leading-relaxed">
-          Key priorities include removing undercut jokes and quippy banter during high-stakes beats, restoring Steve Rogers' New York isolation sequence scored with Henry Jackman's <em>"An Old Friend"</em>, deepening the color grade away from flat television lighting, and upgrading the mix to a custom 7.1.4 Dolby Atmos master.
-        </p>
+      <div class="bg-[#0d0d11] border border-[#1f1f27] rounded-2xl p-6 md:p-8 space-y-4">
+        <h2 class="text-lg font-semibold text-white">Motivation &amp; Vision</h2>
+        <p class="text-sm text-zinc-400 leading-relaxed">The Avengers: Infinity Dawn is my fourth feature edit. Originally, I intended this to be a casual background project to tinker with between larger builds, but my focus simply does not work that way. Before long, it took over and became my main obsession.</p>
+        <p class="text-sm text-zinc-400 leading-relaxed">The MCU is one of the biggest franchises in cinema history, and I genuinely enjoyed a lot of these films when they first came out, some more than others. However, anyone familiar with my previous work knows I have strong aversions to over-exposition, bathos, quips that undercut dramatic stakes, and character themes that are abandoned from one film to the next. For all its box-office dominance, the MCU was notoriously guilty of every single one of those flaws. To put that musical inconsistency into perspective, Iron Man was given five separate themes across the nine films he appeared in. While it makes complete sense for a character's musical identity to grow and evolve over time, that is not what happened here. Between 2008 and 2013 alone, Tony Stark cycled through four completely different themes across four consecutive movies with virtually zero overlap or reprisal.</p>
+        <p class="text-sm text-zinc-400 leading-relaxed">My goal with Infinity Dawn is to strip away the bathos and narrative hand-holding, raise the dramatic stakes, and anchor the film with the musical continuity and weight the franchise should have had from the beginning.</p>
+      </div>
+
+      <div class="bg-[#0d0d11] border border-[#1f1f27] rounded-2xl p-6 md:p-8 space-y-4">
+        <h2 class="text-lg font-semibold text-white">Dialogue &amp; Pacing Trim (~17% of spoken dialogue cut)</h2>
+        <p class="text-sm text-zinc-400 leading-relaxed">Removed nearly 300 lines of redundant exposition, undercut tension, and overly quippy banter across the runtime to give the characters more weight and keep the momentum tight. Nearly 500 edits on the main timeline. Approximately 14 minutes removed and 2 minutes added.</p>
+      </div>
+
+      <div class="bg-[#0d0d11] border border-[#1f1f27] rounded-2xl p-6 md:p-8 space-y-4">
+        <h2 class="text-lg font-semibold text-white">Deleted and Extra Scenes</h2>
+        <p class="text-sm text-zinc-400 leading-relaxed">Many fan edits lean heavily on deleted scenes, though I rarely find them strong enough to justify inclusion. This is the first time I’ve entertained adding one. The scene of Steve in New York, a man out of time. While not all of it worked, there was definitely some strong material there.</p>
+        <p class="text-sm text-zinc-400 leading-relaxed">I initially tried placing it where it was originally intended to go, right after Fury’s line, "No, it’s won with soldiers," which cuts directly to Steve pummeling the punching bag. Because that line carries medium energy leading straight into a high-energy sequence, dropping a low-energy, mournful scene in between completely slammed the brakes on the pacing, so I scrapped the idea. Plus, there was so much more cleanup on this scene than I thought there would be so I was kind of glad to an extent.</p>
+        <p class="text-sm text-zinc-400 leading-relaxed">Later, I returned to the opening of the film. After removing the Chitauri opening and replacing the Paramount/Marvel title cards, the movie had a much slower, more measured start. I placed the scene there instead -- trimmed to remove the waitress and Stan Lee, and scored with "An Old Friend" from <em>Captain America: The Winter Soldier</em>. This makes Steve’s situation feel far more desperate and lonely. It now serves as an effective bookend for both this film and <em>Avengers: Endgame</em>. It brings Steve into the movie 20 minutes earlier. He is like the audience's lens, completely detached, witnessing all of it first hand. Plus, it sets up the Grand Central statue before Tony flies past it and the Leviathan crashes through it during the final battle.</p>
+        <p class="text-sm text-zinc-400 leading-relaxed">I also took this opportunity to make Steve’s flashback during the gym more appropriate to what his thoughts would be using the most poignant scenes from <em>Captain America: The First Avenger</em> and added a few shots from <em>Avengers: Endgame</em> to slip in the Sanctorum in the final battle.</p>
+      </div>
+
+      <div class="bg-[#0d0d11] border border-[#1f1f27] rounded-2xl p-6 md:p-8 space-y-4">
+        <h2 class="text-lg font-semibold text-white">Color Grade &amp; Visuals</h2>
+        <p class="text-sm text-zinc-400 leading-relaxed">Alongside the structural cuts and score overhaul, I completely regraded the film to give it the weight and texture of a serious modern epic. The theatrical release of <em>The Avengers</em> always suffered from a flat, overly bright television aesthetic that undercut the scale of the threat. My goal was to strip away that bright look and push the visuals toward a darker, cooler, high-contrast palette, drawing direct inspiration from Zack Snyder's visual style while attempting to retain the tactile feel of Phase 1 35mm film.</p>
+        <p class="text-sm text-zinc-400 leading-relaxed"><strong class="text-zinc-200">Contrast, Atmosphere &amp; Cap's Suit:</strong> The overall grade was balanced scene-by-scene across different times of day and lighting environments—from bright midday exteriors and overcast daylight to dimly lit interiors and night sequences. Contrast and pivot were shaped to strip away the theatrical warm haze and milky shadow floor while preserving separation, letting cooled-down highlights roll off naturally without clipping. In darker scenes where deeper contrast risked crushing the shadows, the blue channel was selectively lifted in the lower end to keep dark detail readable and give the shadows cool, filmic depth instead of flat black blocks.</p>
+        <p class="text-sm text-zinc-400 leading-relaxed">Captain America's suit was masked and regraded shot-by-shot using targeted Hue vs. Lum and Hue vs. Sat curves tailored across four distinct lighting setups—Helicarrier interiors, harsh New York daylight, low-light scenes, and heavily backlit shots. That preserves fabric weave in dark shadows, stops bright sky rim lighting from turning the shoulders and helmet electric blue, and shifts the flat, pyjama-like 2012 cyan into a grounded, tactical navy. Together, it anchors the team inside a gritty, believable New York instead of leaving them looking like they're standing on a brightly lit soundstage. It wasn’t <em>RoboCop Returns</em> scale, but it wasn’t insignificant either.</p>
+        <p class="text-sm text-zinc-400 leading-relaxed"><strong class="text-zinc-200">Film Grain &amp; Texture:</strong> To unify the live-action plates with the heavy CGI sequences and my own custom VFX additions, I finished the grade with a fine 35mm film grain pass, adding organic texture across the entire frame.</p>
+        <p class="text-sm text-zinc-400 leading-relaxed"><strong class="text-zinc-200">Custom VFX Integration:</strong> I performed a small amount of targeted visual cleanup and compositing on the deleted scene, including painting out distracting background elements and integrating Stark Tower into the street-level skyline.</p>
+      </div>
+
+      <div class="bg-[#0d0d11] border border-[#1f1f27] rounded-2xl p-6 md:p-8 space-y-4">
+        <h2 class="text-lg font-semibold text-white">Score &amp; Audio Restoration</h2>
+        <p class="text-sm text-zinc-400 leading-relaxed">When I started this project, my goal was simple: trim the quips, cut the excess exposition, and bring some musical synergy back to the MCU. As I began cutting and rewatching my progress, however, I hit a few realizations that completely reshaped my approach.</p>
+        <p class="text-sm text-zinc-400 leading-relaxed">At first, I thought the original score was poor. Aside from the iconic main theme, nothing else was landing for me. I resigned myself to the massive, unexpected headache of not just weaving in character motifs, but rescoring almost the entire film from scratch. Yet as I pushed forward, having completely rescored the opening chase sequence, I had a second realization: Alan Silvestri's score wasn't poor; it was poorly utilized. In the theatrical mix, the music sits buried in the background, trailing behind the visuals like an afterthought. Silvestri is a master of cinema; he composed <em>Back to the Future</em>, a film where the music actively drives every ounce of action, drama, and tension. I decided to pivot again. Instead of throwing out most of Silvestri's work, I would put his score in the driver's seat, pushing it forward in the mix the way Zack Snyder or Christopher Nolan use music to propel a scene. I scrapped the full rescore and focused instead on elevating what was already there while threading in specific character motifs.</p>
+        <p class="text-sm text-zinc-400 leading-relaxed">To give the original score that theatrical presence without crowding the center dialogue channel, I sliced the Front L/R channels from the disc mix to lift by +3.0 dB strictly during scored passages. This keeps direct orchestral instruments wide across the front stage, feeds diffuse reflections into the rears, and keeps direct music out of the overhead channels.</p>
+        <ul class="list-disc list-inside space-y-2 text-sm text-zinc-400 pl-2">
+          <li><strong class="text-zinc-200">Captain America:</strong> I initially dropped Henry Jackman's Winter Soldier theme into several of Steve's action beats, and it played brilliantly, until I realized I was diluting the weight of his "Taking a Stand" moment in Cap 2 and my intention was for this to feel as organic as possible. I peeled it all back, leaving only subtle, foundational hints of that theme for him to grow into later.</li>
+          <li><strong class="text-zinc-200">Iron Man:</strong> I mapped Tony's three solo themes across three distinct phases of his arc: the lone hero, the reluctant teammate, and the self-sacrificing hero. Act 1 brings in his original Iron Man theme for his Stuttgart arrival; Act 2 introduces the Iron Man 2 fanfare; and Act 3 was built around Brian Tyler's Iron Man 3 theme for the nuke run. That Iron Man 3 cue played so bloody well, yet the tone wasn't quite right. It felt triumphant rather than carrying the dread of a man flying to his death. As gutted as I was to cut it, I sacrificed that beat for the overall vision, leaving only one subtle hint of the Iron Man 3 score.</li>
+          <li><strong class="text-zinc-200">Hulk, Thor, Natasha &amp; Clint:</strong> I gave the Hulk a brand-new sonic identity using Jóhann Jóhannsson's "The Beast" from <em>Sicario</em>, letting it pulse like an encroaching threat. Clint gets fragments of his Ronin theme, alongside subtle nods from <em>Endgame</em> and <em>Black Widow</em> shared with Nat. Ironically, I expected Thor to end up with the fewest musical additions out of the big three, yet he walked away with the most. Many of these cues are woven deeply into the mix and will likely only catch the ear of viewers intimately familiar with the wider franchise.</li>
+        </ul>
+        <h3 class="text-base font-semibold text-white pt-3">Fixing "Atmouse"</h3>
+        <p class="text-sm text-zinc-400 leading-relaxed">Anyone even remotely into decent home-theater audio knows the term "Atmouse," the nickname given to Disney's notoriously neutered home-video Dolby Atmos mixes. To prevent budget TV speakers and soundbars from distorting, Disney routinely compromises its commercial disc and streaming tracks by rolling off deep sub-bass, collapsing the surround and overhead channels toward the front screen, and padding down overall dynamic range. <em>The Avengers</em> Blu-ray suffers heavily from all three flaws, leaving the action feeling thin and flat.</p>
+        <ul class="list-disc list-inside space-y-2 text-sm text-zinc-400 pl-2">
+          <li><strong class="text-zinc-200">Sub-Bass &amp; LFE Restoration:</strong> Disney shelved off low-end energy below 30 to 35 Hz. By dialling in a targeted 38 Hz low shelf, a 60 Hz punch bell, and a 120 Hz roll-off (capped at -3.5 dBFS), I restored the physical, chest-thumping weight of heavy impacts without muddying the master.</li>
+          <li><strong class="text-zinc-200">Spatial Envelope &amp; Dynamics:</strong> I re-expanded the collapsed surround bed to open up the soundstage, leaving the overhead height channels at their native levels where they already carried proper presence, while restoring full dynamic range between quiet character scenes and full-scale battle sequences.</li>
+        </ul>
+        <p class="text-sm text-zinc-400 leading-relaxed">From a technical standpoint, this is the most ambitious audio work I have ever tackled. Mixed in native 7.1.4 Dolby Atmos, the timeline spans 40 audio tracks across 4 buses, with each imported score isolated on its own track and shaped with independent EQ. I also applied tailored spatial reverb to every rescored element in an attempt to get it to sit as seamlessly as possible across the 7-channel bed right alongside Silvestri's original mix. The result feels far more cohesive and integrated than my previous modern rescores on <em>The Flash</em> or <em>Predator</em>, so much so that I plan to revisit both of those projects down the line and give them the exact same treatment.</p>
+        <p class="text-sm text-zinc-400 leading-relaxed pt-2"><strong class="text-zinc-200">Contact &amp; Availability:</strong> I can be contacted via DM, or you can email <a href="mailto:t800fanedits@gmail.com?subject=avengers%20infinity%20dawn" class="text-cyan-300 hover:underline">t800fanedits@gmail.com</a> for an auto-response (make sure the subject line contains <code class="text-zinc-200">avengers infinity dawn</code>).</p>
       </div>
     </div>
 
-    <!-- Specs & Sources -->
+    <!-- Specs & Sources Tab -->
     <div id="tab-specs" class="tab-panel hidden space-y-6">
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="bg-[#0d0d11] border border-[#1f1f27] rounded-2xl p-6 md:p-8 overflow-x-auto">
+        <h2 class="text-lg font-semibold text-white mb-4">Technical Specs</h2>
+        <table class="w-full text-left text-xs md:text-sm border-collapse min-w-[700px]">
+          <thead>
+            <tr class="border-b border-[#1f1f27] text-zinc-400 uppercase tracking-[0.12em] text-[11px]">
+              <th class="py-3 pr-4">Spec Tier</th>
+              <th class="py-3 px-4">Size</th>
+              <th class="py-3 px-4">Video / Container</th>
+              <th class="py-3 px-4">Color Space</th>
+              <th class="py-3 px-4">Audio Streams</th>
+              <th class="py-3 pl-4">Subtitles</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[#1f1f27] text-zinc-300">
+            <tr>
+              <td class="py-3.5 pr-4 font-semibold text-white">4K Blu-ray Remux</td>
+              <td class="py-3.5 px-4">65GB</td>
+              <td class="py-3.5 px-4">2160p MKV / HEVC (H.265) / 23.976 FPS / 60 Mbps</td>
+              <td class="py-3.5 px-4">Rec.2020 - HDR10</td>
+              <td class="py-3.5 px-4">7.1.4 Dolby Atmos (48 kHz / 24-bit), 5.1 Dolby Digital, Stereo AAC Downmix</td>
+              <td class="py-3.5 pl-4 text-zinc-400">English Forced, English, French, German, Italian, Spanish (Latin American), Portuguese (Brazilian), Dutch, Polish, Hungarian, Russian, Japanese, Chinese</td>
+            </tr>
+            <tr>
+              <td class="py-3.5 pr-4 font-semibold text-white">4K Web Stream</td>
+              <td class="py-3.5 px-4">30GB</td>
+              <td class="py-3.5 px-4">2160p MKV / HEVC (H.265) / 23.976 FPS / 30 Mbps</td>
+              <td class="py-3.5 px-4">Rec.2020 - HDR10</td>
+              <td class="py-3.5 px-4">5.1 Dolby Digital, Stereo AAC Downmix</td>
+              <td class="py-3.5 pl-4 text-zinc-400">English Forced, English, French, German, Italian, Spanish (Latin American), Portuguese (Brazilian), Dutch, Polish, Hungarian, Russian, Japanese, Chinese</td>
+            </tr>
+            <tr>
+              <td class="py-3.5 pr-4 font-semibold text-white">1080p SDR</td>
+              <td class="py-3.5 px-4">8GB</td>
+              <td class="py-3.5 px-4">1080p MKV / HEVC (H.265) / 23.976 FPS / 8 Mbps</td>
+              <td class="py-3.5 px-4">Rec.709 SDR (Tone-Mapped)</td>
+              <td class="py-3.5 px-4">5.1 Dolby Digital, Stereo AAC Downmix</td>
+              <td class="py-3.5 pl-4 text-zinc-400">English Forced, English, French, German, Italian, Spanish (Latin American), Portuguese (Brazilian), Dutch, Polish, Hungarian, Russian, Japanese, Chinese</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="mt-5 text-xs text-zinc-400 leading-relaxed">
+          <strong class="text-zinc-200">Presentation Note:</strong> Mastered natively in 4K HDR (Rec.2020) with a dedicated 7.1.4 mix. The original audio tracks contained harsh True-Peak overshoots during high-action sequences; this track has been remastered to eliminate digital clipping and inter-sample distortion while retaining full dynamic range. The 1080p SDR version uses automated tone-mapping, which narrows dynamic range compared to the wide-gamut master. Stereo tracks are automated downmixes, and non-English subtitles are machine-translated for basic accessibility. For the intended visual and acoustic experience, the 4K HDR master on a surround setup is strongly recommended.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         <div class="bg-[#0d0d11] border border-[#1f1f27] rounded-2xl p-6">
-          <h3 class="text-sm font-semibold uppercase tracking-[0.15em] text-cyan-300 mb-4">Technical Master</h3>
-          <ul class="space-y-3 text-sm text-zinc-400">
-            <li class="flex justify-between border-b border-[#1f1f27] pb-2"><span>Video</span><span class="text-zinc-200">4K Dolby Vision / HDR10</span></li>
-            <li class="flex justify-between border-b border-[#1f1f27] pb-2"><span>Audio</span><span class="text-zinc-200">Dolby Atmos 7.1.4</span></li>
-            <li class="flex justify-between border-b border-[#1f1f27] pb-2"><span>Color Pipeline</span><span class="text-zinc-200">DaVinci Resolve Studio</span></li>
-            <li class="flex justify-between"><span>Artwork &amp; NFO</span><a href="https://drive.google.com/drive/folders/1-cxFn06jF1-08C6vPKgY61TZfwxFvst4" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:underline">Google Drive Folder &nearr;</a></li>
+          <h3 class="text-sm font-semibold uppercase tracking-[0.15em] text-cyan-300 mb-3">4K Blu-ray Sources</h3>
+          <ul class="space-y-2 text-sm text-zinc-400">
+            <li><em>The Avengers</em> (2012)</li>
+            <li><em>Captain America: The First Avenger</em> (2011)</li>
+            <li><em>Avengers: Endgame</em> (2019)</li>
+            <li><em>Ant-Man</em> (2015)</li>
+            <li><em>Star Trek: Into Darkness</em> (2013)</li>
           </ul>
         </div>
         <div class="bg-[#0d0d11] border border-[#1f1f27] rounded-2xl p-6">
-          <h3 class="text-sm font-semibold uppercase tracking-[0.15em] text-cyan-300 mb-4">Key Sources &amp; Score</h3>
-          <ul class="space-y-3 text-sm text-zinc-400">
-            <li><em>The Avengers</em> (2012) 4K UHD Blu-ray</li>
-            <li>Deleted Scenes (Steve Rogers New York isolation)</li>
-            <li>Alan Silvestri &mdash; Original &amp; <em>Infinity War / Endgame</em> motifs</li>
-            <li>Henry Jackman &mdash; <em>Captain America: The Winter Soldier</em></li>
-            <li>Brian Tyler &mdash; <em>Iron Man 3</em> motifs</li>
+          <h3 class="text-sm font-semibold uppercase tracking-[0.15em] text-cyan-300 mb-3">Blu-ray Sources</h3>
+          <ul class="space-y-2 text-sm text-zinc-400">
+            <li><em>The Avengers</em> (2012)</li>
+          </ul>
+        </div>
+        <div class="bg-[#0d0d11] border border-[#1f1f27] rounded-2xl p-6">
+          <h3 class="text-sm font-semibold uppercase tracking-[0.15em] text-cyan-300 mb-3">Lossless FLAC Scores</h3>
+          <ul class="space-y-1.5 text-sm text-zinc-400">
+            <li><em>The Avengers</em> (2012)</li>
+            <li><em>Iron Man</em> (2008)</li>
+            <li><em>Iron Man 2</em> (2010)</li>
+            <li><em>Captain America: The First Avenger</em> (2011)</li>
+            <li><em>Thor</em> (2011)</li>
+            <li><em>Iron Man 3</em> (2013)</li>
+            <li><em>Captain America: The Winter Soldier</em> (2014)</li>
+            <li><em>Avengers: Infinity War</em> (2018)</li>
+            <li><em>Avengers: Endgame</em> (2019)</li>
+            <li><em>Black Widow</em> (2021)</li>
+            <li><em>Sicario</em> (2015)</li>
           </ul>
         </div>
       </div>
+
+      <div class="bg-[#0d0d11] border border-[#1f1f27] rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <h3 class="text-sm font-semibold text-white">Artwork &amp; Metadata Pack</h3>
+          <p class="text-xs text-zinc-400 mt-1">Custom poster, backdrop, Blu-ray cover, and Kodi/Emby metadata files hosted on Google Drive.</p>
+        </div>
+        <a href="https://drive.google.com/drive/folders/1-cxFn06jF1-08C6vPKgY61TZfwxFvst4?usp=sharing" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-lg bg-cyan-500/15 border border-cyan-500/40 text-cyan-200 hover:bg-cyan-500/25 transition-colors text-xs font-semibold uppercase tracking-[0.12em] whitespace-nowrap">
+          Open Google Drive &nearr;
+        </a>
+      </div>
     </div>
 
-    <!-- Change Notes -->
+    <!-- Rescore List Tab -->
+    <div id="tab-score" class="tab-panel hidden space-y-6">
+      <div class="bg-[#0d0d11] border border-[#1f1f27] rounded-2xl p-6 md:p-8">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+          <h2 class="text-lg font-semibold text-white">Timestamped Rescore List</h2>
+          <input type="text" id="scoreSearch" oninput="filterScore()" placeholder="Search cues or timestamps..." class="bg-[#070709] border border-[#1f1f27] rounded-lg px-3.5 py-2 text-xs text-zinc-200 placeholder-zinc-500 focus:outline-none focus:border-cyan-400 w-full sm:w-64" />
+        </div>
+        <div id="scoreList" class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs font-mono text-zinc-300"></div>
+      </div>
+    </div>
+
+    <!-- Change Notes Tab -->
     <div id="tab-notes" class="tab-panel hidden space-y-6">
       <div class="bg-[#0d0d11] border border-[#1f1f27] rounded-2xl p-6 md:p-8">
-        <h2 class="text-lg font-semibold text-white mb-4">Major Edit Highlights</h2>
-        <ul class="list-disc list-inside space-y-2.5 text-sm text-zinc-400 leading-relaxed">
-          <li>Restored Steve Rogers' deleted New York apartment and diner isolation sequence, rescored with Henry Jackman's <em>"An Old Friend."</em></li>
-          <li>Removed quippy dialogue and bathos undercutting dramatic beats throughout the Helicarrier and Battle of New York sequences.</li>
-          <li>Full dark, high-contrast color regrade with targeted refinements to Captain America's suit saturation and brightness.</li>
-          <li>Expanded and rebalanced orchestral rescore weaving MCU thematic continuity (Brian Tyler, Henry Jackman, Alan Silvestri) into the 7.1.4 Dolby Atmos bed.</li>
-        </ul>
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+          <h2 class="text-lg font-semibold text-white">Complete Change Notes</h2>
+          <input type="text" id="notesSearch" oninput="filterNotes()" placeholder="Search scenes, edits, or dialogue..." class="bg-[#070709] border border-[#1f1f27] rounded-lg px-3.5 py-2 text-xs text-zinc-200 placeholder-zinc-500 focus:outline-none focus:border-cyan-400 w-full md:w-64" />
+        </div>
+        <div class="flex flex-wrap gap-2 mb-6" id="tagFilters">
+          <button onclick="setTag('ALL', this)" class="tag-btn px-3 py-1.5 rounded-full text-[11px] border border-cyan-400 bg-cyan-500/20 text-white">All</button>
+          <button onclick="setTag('Added', this)" class="tag-btn px-3 py-1.5 rounded-full text-[11px] border border-[#1f1f27] bg-[#070709] text-zinc-400 hover:text-white">Added</button>
+          <button onclick="setTag('Removed', this)" class="tag-btn px-3 py-1.5 rounded-full text-[11px] border border-[#1f1f27] bg-[#070709] text-zinc-400 hover:text-white">Removed</button>
+          <button onclick="setTag('Removed Lines', this)" class="tag-btn px-3 py-1.5 rounded-full text-[11px] border border-[#1f1f27] bg-[#070709] text-zinc-400 hover:text-white">Removed Lines</button>
+          <button onclick="setTag('Changed', this)" class="tag-btn px-3 py-1.5 rounded-full text-[11px] border border-[#1f1f27] bg-[#070709] text-zinc-400 hover:text-white">Changed</button>
+          <button onclick="setTag('Replaced', this)" class="tag-btn px-3 py-1.5 rounded-full text-[11px] border border-[#1f1f27] bg-[#070709] text-zinc-400 hover:text-white">Replaced</button>
+        </div>
+        <div id="notesList" class="space-y-6"></div>
       </div>
     </div>
 
-    <!-- Clips & Reviews -->
+    <!-- Clips & Reviews Tab -->
     <div id="tab-clips" class="tab-panel hidden space-y-6">
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div class="bg-[#0d0d11] border border-[#1f1f27] rounded-2xl p-5">
@@ -168,6 +296,296 @@
   </footer>
 
   <script>
+    const scoreData = [
+      "00:00:07:21 — An Old Friend (Captain America: The Winter Soldier, 2014)",
+      "00:18:47:19 — The Beast (Sicario, 2015)",
+      "00:21:01:18 — The Winter Soldier (Captain America: The Winter Soldier, 2014)",
+      "00:40:09:03 — Gulmira (Iron Man, 2008)",
+      "00:42:17:12 — Odin Confesses (Thor, 2011)",
+      "00:45:52:01 — Lemurian Star (Captain America: The Winter Soldier, 2014)",
+      "00:55:54:23 — Captain America Suite (Captain America: The Winter Soldier, 2014)",
+      "00:59:18:21 — Natasha's Fragments (Black Widow, 2021)",
+      "01:08:49:10 — The Beast (Sicario, 2015)",
+      "01:12:36:11 — Not Worthy (Thor, 2011)",
+      "01:17:48:09 — Banishment (Thor, 2011)",
+      "01:18:58:05 — You Shouldn't Be Here (Avengers: Endgame, 2019)",
+      "01:20:22:09 — Mayhem In Monaco (Iron Man 2, 2010)",
+      "01:24:24:15 — Not Worthy (Thor, 2011)",
+      "01:25:52:21 — You Shouldn't Be Here (Avengers: Endgame, 2019)",
+      "01:26:07:16 — Natasha's Fragments (Black Widow, 2021)",
+      "01:35:24:20 — Brothers Fight (Thor, 2011)",
+      "01:40:21:19 — Motorcycle Mayhem (Captain America: The First Avenger, 2011)",
+      "01:40:27:06 — Pick Up A Fossil (Captain America: The Winter Soldier, 2014)",
+      "01:43:57:17 — Destroyer Attack (Thor, 2011)",
+      "01:50:12:05 — The Beast (Sicario, 2015)",
+      "01:51:27:23 — Gulmira (Iron Man, 2008)",
+      "01:56:53:07 — Idealists (Iron Man 3, 2013)",
+      "02:03:20:21 — Catch (Avengers: Infinity War, 2018)"
+    ];
+
+    const sceneNotes = [
+      {
+        title: "Opening Scene",
+        items: [
+          "[Removed] Opening Chitauri Scene",
+          "[Removed] Marvel and Paramount Tesseract titles",
+          "[Added] A heavily edited deleted scene of Steve in New York opens the movie",
+          "[Added] An Old Friend from Captain America: The Winter Soldier to Steve's scene",
+          "[Added] Paramount title from Star Trek Into Darkness and Marvel titles from Ant-Man",
+          "[Removed Lines] It is on a little world, a human world. / They would wield its power, but our ally knows its workings as they never will. / He is ready to lead and our force, our Chitauri, will follow. / A world will be his. The universe, yours. / And the humans, what can they do but burn?"
+        ]
+      },
+      {
+        title: "SHIELD Base Scene",
+        items: [
+          "[Changed] When the main theme starts as the helicopter flies over",
+          "[Removed] Shots of S.H.I.E.L.D. employees evacuating",
+          "[Removed] Fury's ridiculously high jump from the helicopter",
+          "[Added] More gunshots from Fury",
+          "[Removed] Pointless lines",
+          "[Removed Lines] HILL: Sir, evacuation may be futile. / FURY: We should tell them to go back to sleep? / the Tesseract's energy, a minimum safe distance. / Is that supposed to be funny? - No, it's not funny at all. / But we don't have the harness. / Well, I see better from a distance. / Have you seen anything that might set this thing off? / Doors open from both sides. / Okay, let's go. No, leave it. Go! / We're clear upstairs, sir. / COULSON ON RADIO: Director? / FURY: Sound a general call. I want every living soul not working rescue looking for that briefcase. / Roger that. / As of right now,"
+        ]
+      },
+      {
+        title: "Title Screen",
+        items: [
+          "[Removed] The Avengers title screen",
+          "[Added] Custom title screen"
+        ]
+      },
+      {
+        title: "Russia Scene",
+        items: [
+          "[Removed] Comedy and pointless lines",
+          "[Removed Lines] Are you kidding? I'm working. / This takes precedence. / I'm in the middle of an interrogation. / This moron is giving me everything. / I don't give everything. / Look, you can't pull me"
+        ]
+      },
+      {
+        title: "India Scene",
+        items: [
+          "[Removed] Comedy and pointless lines",
+          "[Added] New score hinted for Banner: The Beast from Sicario",
+          "[Removed Lines] You should've got paid up front, Banner. / Yoga / Doctor, we're facing a potential global catastrophe. / (CHUCKLES) Well, those I actively try to avoid. / We're good here."
+        ]
+      },
+      {
+        title: "Council Scene",
+        items: [
+          "[Removed Lines] Not Asgard. Loki. / He can't be working alone. What about the other one? / His brother. / Our intelligence says but he's worlds away. / We can't depend on him to help, either. / It's up to us. / It was designed for exactly this... / Phase 2 isn't ready. Our enemy is."
+        ]
+      },
+      {
+        title: "Gym Scene",
+        items: [
+          "[Replaced] Flashback scenes replaced with more relevant scenes or more neutral grading",
+          "[Added] The Winter Soldier theme very subtly during Steve swapping punch bags from Captain America: The Winter Soldier, like his PTSD is eating away at him while everything is quiet.",
+          "[Removed Lines] This guy is still alive!"
+        ]
+      },
+      {
+        title: "Tony & Pepper Scene",
+        items: [
+          "[Removed] Comedy and pointless lines",
+          "[Removed Lines] PEPPER: You disconnected the transmission lines? Are we off the grid? / a beacon of self-sustaining clean energy. / PEPPER: Well, assuming and it actually works. / STARK: I assume. / I'm actually out. / And, sorry, but the security snafu? That was on you. / My private elevator... - You mean our elevator? / It was teeming with sweaty workmen. / about the cellist. Is that still a thing? / She moved back to Portland. / PEPPER: What? Boo!"
+        ]
+      },
+      {
+        title: "Quinjet Scene 1",
+        items: [
+          "[Removed] Comedy and pointless lines",
+          "[Removed Lines] When he's not that thing, though, the guy's like a Stephen Hawking. / He's like a smart person. / I've sort of met you. I mean, I watched you while you were sleeping."
+        ]
+      },
+      {
+        title: "Loki & Chitauri Scene",
+        items: [
+          "[Removed] Pointless lines",
+          "[Removed Lines] You question us? / You question him, he who put the sceptre in your hand? / Who gave you ancient knowledge and new purpose when you were cast out, defeated? / The rightful king of Asgard, betrayed. / Your ambition is little and born of childish need. / We look beyond the Earth to the greater worlds the Tesseract will unveil."
+        ]
+      },
+      {
+        title: "External Helicarrier Scene",
+        items: [
+          "[Changed] Trimmed first shot of Banner so he looks less awkward",
+          "[Removed] Comedy and pointless lines",
+          "[Removed Lines] I thought Coulson was gonna swoon. / Is this a submarine? Really? / They want me in a submerged, pressurised, metal container? / No, no, this is much worse."
+        ]
+      },
+      {
+        title: "Internal Helicarrier Scene 1",
+        items: [
+          "[Removed] Comedy and pointless lines",
+          "[Removed Lines] the Tesseract, / We got all the toys. / I mean, if it's not too much trouble. / No, no. It's fine. / It's a vintage set. It took me a couple of years to collect them all. / Near mint. Slight foxing around the edges, but…"
+        ]
+      },
+      {
+        title: "Stuttgart Scene",
+        items: [
+          "[Removed] Shoot to Thrill by AC/DC",
+          "[Added] Gulmira from Iron Man to score his arrival",
+          "[Removed] Comedy and pointless lines",
+          "[Removed Lines] Not today! / The guy's all over the place. / Make your move, Reindeer Games."
+        ]
+      },
+      {
+        title: "Quinjet Scene 2",
+        items: [
+          "[Removed] Comedy and pointless lines",
+          "[Removed Lines] Just get him here. We're low on time. / STARK: What, Rock of Ages / What's your thing, Pilates? / It's like calisthenics. You might have missed doing time as a Capsicle. / What's the matter? Are you scared of a little lightning? / I'm not overly fond of what follows. / And now there's that guy."
+        ]
+      },
+      {
+        title: "Cliffside Scene",
+        items: [
+          "[Added] Odin Confesses from Thor as Thor & Loki talk",
+          "[Added] First glimpse of Steve's theme using Lemurian Star from Captain America: The Winter Soldier as he breaks them up",
+          "[Removed] Comedy and pointless lines; trimmed overly long Thor/Loki back-and-forth ahead of Tony's arrival",
+          "[Removed Lines] With the Bifrost gone, how much dark energy did the Allfather have to muster to conjure you here to your precious Earth? / So you take the world I love as a recompense for your imagined slights? / my protection, Loki. / And you're doing a marvellous job with that. / The humans slaughter each other in droves while you idly fret. / I mean to rule them, as why should I not? / You think yourself above them? / Well, yes. / and when I wield it... / Who showed you this power? / But I've sent it off, I know not where. / I'm listening. / Do not touch me again. / Then don't take my stuff. / Shakespeare in the Park? / Doth Mother know you wear-eth her drapes? / This is beyond you, metal man. / Loki will face Asgardian justice. / Tourist. / How about that? / Yeah... No. / Bad call. He loves his hammer. / You want me to put the hammer down?"
+        ]
+      },
+      {
+        title: "Internal Helicarrier Scene 2",
+        items: [
+          "[Added] First 6 notes of Natasha's theme using Natasha's Fragments from Black Widow very subtly to hint at her past",
+          "[Added] Slow part of the main theme using Captain America Suite from Captain America: The Winter Soldier as Steve looks for the Hydra weapons as a set up for what Hydra does in his next film",
+          "[Removed] Comedy and pointless lines",
+          "[Removed Lines] Well, let me know if \"real power\" wants a magazine or something. / He really grows on you, doesn't he? / That guy's brain is a bag full of cats. / You could smell crazy on him. / Have care how you speak. Loki is beyond reason, but he is of Asgard. And he is my brother. / He killed 80 people in two days. / He's adopted. / I'm just saying, pick a weekend. I'll fly you to Portland. Keep love alive. / It means the portal won't collapse on itself like it did at S.H.I.E.L.D. / No hard feelings, Point Break. You've got a mean swing. / Also, it means the portal / Raise the mizzenmast. Jib the topsails. / That man is playing Galaga. He thought we wouldn't notice, but we did. / Your work on antielectron collisions is unparalleled. And I'm a huge fan of the way you lose control and turn into an enormous green rage-monster. / I understood that reference. / Mellow jazz, bongo drums, huge bag of weed? / We pretend on Asgard that we're more advanced but we come here, battling like bilge snipe. / Like what? - Bilge snipe. You know, huge, scaly, big antlers. Well, they are repulsive. And they trample everything in their path. / Send Thor as well. / for your cooperation. / Are you above or below angry bees? / ROGERS: Stark, so help me God, if you make one more wisecrack... / STARK: Threat! Verbal threat. I feel threatened. / ROGERS: Show some respect. STARK: Respect what? / You people are so petty and tiny."
+        ]
+      },
+      {
+        title: "Helicarrier Attack Scene",
+        items: [
+          "[Added] Banner's theme hitting its peak using The Beast from Sicario as he transforms",
+          "[Added] Not Worthy from Thor when he pulls Mjölnir towards him",
+          "[Added] Banishment from Thor for the Coulson/Cell scene",
+          "[Added] You Shouldn't Be Here from Avengers: Endgame is used to finish Clint/Nat fight",
+          "[Added] Mayhem in Monaco from Iron Man 2 for Tony fixing the engine.",
+          "[Removed] Comedy and pointless lines",
+          "[Removed Lines] Take us to the water! - We're flying blind. / Navigation's recalibrating after the engine failure. / Is the sun coming up? Then put it on the left. / superconducting coolant system back online before I can access the rotors, work on dislodging the debris. / What does it look like in there? / It seems to run on some form of electricity. / Well, you're not wrong. / We are not your enemies, Banner. / We have the Hulk and Thor on Research Level 4. / Don't get too close. / Target angry, target angry! / Engine one is now in shut-down. / AGENT 2: Sir, we've lost all power in engine one. / Are you ever not going to fall for that? / ROGERS: I need a minute here! / Uh-oh. / Help!"
+        ]
+      },
+      {
+        title: "Post Helicarrier Attack Scene 1 (Coulson)",
+        items: [
+          "[Removed] Coulson's presumptuous framing of his own death as the catalyst",
+          "[Removed Lines] Sorry, boss. / The god rabbited. / No, I'm clocking out here. / Not an option. / It's okay, boss. This was never gonna work if they didn't have something / FURY: Agent Coulson is down. / AGENT: A medical team is on its way to your location. / FURY: They're here. / They called it."
+        ]
+      },
+      {
+        title: "Thor/Banner & Guard Scene",
+        items: [
+          "[Added] Not Worthy from Thor as he looks down at Mjölnir",
+          "[Removed] Comedy and pointless lines",
+          "[Removed Lines] SECURITY GUARD: You fell out of the sky. / You did scare the hell out of some pigeons, though. / Lucky. Or just good aim. / Right through the ceiling. / Big and green and buck-ass nude. / Didn't think those would fit you until you shrunk down to a regular-size feller. / Well, then, son, you've got a condition."
+        ]
+      },
+      {
+        title: "Post Helicarrier Attack Scene 2 (Briefing / Aftermath)",
+        items: [
+          "[Removed] Fury manipulating them into their decision so the fallout itself acts as the catalyst",
+          "[Added] You Shouldn’t Be Here from Avengers: Endgame, the latter half is used for their talk",
+          "[Added] Last 3 notes of Natasha's theme using Natasha's Fragments from Black Widow, very subtly as Clint asks if her mind has ever been messed with",
+          "[Removed] Comedy and pointless lines",
+          "[Removed Lines] How did you get him out? / Cognitive recalibration. I hit you really hard on the head. / But you don't. You're a spy, not a soldier. Now you want to wade into a war. Why? / What did Loki do to you? / He didn't. I just... I've been compromised. / Hey, you guys aren't / Son, just don't. / Those cards, they were in Coulson's locker, not in his jacket. / They needed the push."
+        ]
+      },
+      {
+        title: "Tony & Loki Scene",
+        items: [
+          "[Removed] Comedy and pointless lines",
+          "[Changed] JARVIS sends the suit to save Tony automatically rather than Tony shouting for it, as if set up as a contingency",
+          "[Removed Lines] It's seen a bit of mileage, and you've got the glow stick of destiny. / We're sort of like a team. \"Earth's mightiest heroes\"-type thing. / It takes us a while to get any traction, I'll give you that one. / This usually works. / Well, performance issues, it's not uncommon. One out of five... (GRUNTS) / Deploy! Deploy!"
+        ]
+      },
+      {
+        title: "Battle of New York Scene",
+        items: [
+          "[Added] Brothers Fight from Thor as Thor and Loki fight",
+          "[Added] Motorcycle Mayhem from Captain America: The First Avenger as Cap lands on the front of the police car",
+          "[Added] Pick Up A Fossil from Captain America: The Winter Soldier where it blends the theme from his first film into the second as he takes out the Chitauri",
+          "[Added] Destroyer Attack from Thor as Thor lights up the portal",
+          "[Added] The Beast from Sicario under Loki scene to strip the humor and ground the moment",
+          "[Added] Gulmira from Iron Man as Tony flies inside a Leviathan",
+          "[Added] Idealists from Iron Man 3 as Tony plummets from the sky",
+          "[Added] Quick shot of the Sanctorum from Avengers: Endgame",
+          "[Removed] Comedy and pointless lines",
+          "[Removed Lines] What? Did you stop for drive-through? / STARK: Seeing. Still working on believing. / Just like Budapest all over again. / You and I remember Budapest very differently. / Does the army know what's happening here? / Well, we got its attention. / What the hell was step two? / So, this all seems horrible. / I've seen worse. / No, we could use a little worse. / I'm bringing the party to you. / I don't see how that's a party. / Send the rest. / Better clench up, Legolas. / Slow them down. / Smash. / Well, they can't bank worth a damn. / So find a tight corner. / I will roger that. / Oh, boy. / Nice call. / What else you got? / BARTON: Thor is taking on a squadron down on Sixth. And he didn't invite me. / Well, maybe it's not about guns. / Yeah. It's gonna be fun. / Okay, turn, turn. / Less! Less! / A little help? / Puny god. / Jarvis, you ever hear the tale of Jonah? / I wouldn't consider him a role model. / And I know just where to put it. / ROGERS: Stark, you know that's a one-way trip. / Save the rest for the turn, J. / to contain the violence but clearly, it is outmatched. / in all my years of reporting, I have never seen anything like this. / We have limited information on the team but we do know that / He's not slowing down. / Please tell me nobody kissed me. / All right, yay! Hurray. Good job, guys. / Let's just not come in tomorrow. Let's just take a day. / There's a shawarma joint about two blocks from here. but I want to try it. / And then shawarma after. / If it's all the same to you, I'll have that drink now."
+        ]
+      },
+      {
+        title: "Post Battle of New York Scene",
+        items: [
+          "[Removed Lines] I love you, Thor! / And this green guy walks up and he goes... (ROARS) / I don't exactly feel safer with those things out there. / It just seems that there's a lot they're not telling us. / WOMAN: What, this is all somehow their fault? / Wherever he is, and wherever any of them are,"
+        ]
+      },
+      {
+        title: "End Credits",
+        items: [
+          "[Added] The Avengers will return card",
+          "[Removed] Original end-credit cards",
+          "[Added] Custom end-credit cards with title",
+          "[Removed] Mid- and end-credits scenes",
+          "[Removed] Live to Rise by Soundgarden",
+          "[Added] Catch from Infinity War",
+          "[Removed] End-Credits Scene",
+          "[Removed Lines] (End-Credits Scene) THE OTHER: Humans. They are not the cowering wretches we were promised. They stand. They are unruly, and therefore cannot be ruled. To challenge them is to court death."
+        ]
+      }
+    ];
+
+    let activeTag = 'ALL';
+
+    function renderScore(query = '') {
+      const el = document.getElementById('scoreList');
+      const q = query.toLowerCase();
+      el.innerHTML = scoreData
+        .filter(item => item.toLowerCase().includes(q))
+        .map(item => `<div class="bg-[#070709] border border-[#1f1f27] rounded-lg px-3 py-2">${item}</div>`)
+        .join('');
+    }
+
+    function filterScore() {
+      renderScore(document.getElementById('scoreSearch').value);
+    }
+
+    function renderNotes(query = '') {
+      const el = document.getElementById('notesList');
+      const q = query.toLowerCase();
+      el.innerHTML = sceneNotes.map(scene => {
+        const filtered = scene.items.filter(line => {
+          const matchTag = activeTag === 'ALL' || line.includes('[' + activeTag + ']');
+          const matchText = scene.title.toLowerCase().includes(q) || line.toLowerCase().includes(q);
+          return matchTag && matchText;
+        });
+        if (!filtered.length) return '';
+        return `
+          <div class="border border-[#1f1f27] rounded-xl overflow-hidden">
+            <div class="bg-[#121218] px-4 py-2.5 border-b border-[#1f1f27]">
+              <h3 class="text-xs font-semibold uppercase tracking-[0.15em] text-cyan-300">${scene.title}</h3>
+            </div>
+            <ul class="divide-y divide-[#1f1f27] text-sm text-zinc-300">
+              ${filtered.map(line => `<li class="px-4 py-2.5 leading-relaxed bg-[#070709]">${line}</li>`).join('')}
+            </ul>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function filterNotes() {
+      renderNotes(document.getElementById('notesSearch').value);
+    }
+
+    function setTag(tag, btnEl) {
+      activeTag = tag;
+      document.querySelectorAll('.tag-btn').forEach(btn => {
+        btn.classList.remove('border-cyan-400', 'bg-cyan-500/20', 'text-white');
+        btn.classList.add('border-[#1f1f27]', 'bg-[#070709]', 'text-zinc-400');
+      });
+      btnEl.classList.add('border-cyan-400', 'bg-cyan-500/20', 'text-white');
+      btnEl.classList.remove('border-[#1f1f27]', 'bg-[#070709]', 'text-zinc-400');
+      filterNotes();
+    }
+
     function switchTab(name) {
       document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
       document.querySelectorAll('.tab-btn').forEach(b => {
@@ -179,6 +597,9 @@
       active.classList.add('border-cyan-400', 'text-white', 'font-semibold');
       active.classList.remove('border-transparent', 'text-zinc-400');
     }
+
+    renderScore();
+    renderNotes();
   </script>
 </body>
 </html>
