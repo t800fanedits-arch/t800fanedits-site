@@ -87,6 +87,7 @@
       <button onclick="switchTab('overview')" id="btn-overview" class="tab-btn py-4 border-b-2 border-emerald-400 text-white font-semibold whitespace-nowrap">Overview</button>
       <button onclick="switchTab('specs')" id="btn-specs" class="tab-btn py-4 border-b-2 border-transparent text-zinc-400 hover:text-white whitespace-nowrap">Specs &amp; Sources</button>
       <button onclick="switchTab('notes')" id="btn-notes" class="tab-btn py-4 border-b-2 border-transparent text-zinc-400 hover:text-white whitespace-nowrap">Change Notes</button>
+      <button onclick="switchTab('clips')" id="btn-clips" class="tab-btn py-4 border-b-2 border-transparent text-zinc-400 hover:text-white whitespace-nowrap">Clips &amp; Reviews</button>
     </div>
   </div>
 
@@ -116,7 +117,7 @@
 
       <div class="bg-[#0d0d11] border border-[#1f1f27] rounded-2xl p-6 md:p-8 space-y-3">
         <h2 class="text-lg font-semibold text-white">Contact &amp; Availability</h2>
-        <p class="text-sm text-zinc-400 leading-relaxed">I can be contacted via email <a href="mailto:t800fanedits@gmail.com?subject=predator%20exile" class="text-emerald-300 hover:underline">t800fanedits@gmail.com</a> for an auto-response (make sure the subject line contains <code class="text-zinc-200">predator exile</code>).</p>
+        <p class="text-sm text-zinc-400 leading-relaxed">I can be contacted via DM, or you can email <a href="mailto:t800fanedits@gmail.com?subject=predator%20exile" class="text-emerald-300 hover:underline">t800fanedits@gmail.com</a> for an auto-response (make sure the subject line contains <code class="text-zinc-200">predator exile</code>).</p>
       </div>
     </div>
 
@@ -212,6 +213,30 @@
           <button onclick="setTag('Replaced Line', this)" class="tag-btn px-3 py-1.5 rounded-full text-[11px] border border-[#1f1f27] bg-[#070709] text-zinc-400 hover:text-white">Replaced Line</button>
         </div>
         <ul id="notesList" class="space-y-2 text-sm text-zinc-300"></ul>
+      </div>
+    </div>
+
+    <!-- Clips & Reviews Tab -->
+    <div id="tab-clips" class="tab-panel hidden space-y-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-[#0d0d11] border border-[#1f1f27] rounded-2xl p-5">
+          <h3 class="text-sm font-semibold text-zinc-200 mb-3">Predator Preview</h3>
+          <div class="aspect-video w-full overflow-hidden rounded-xl border border-[#1f1f27] bg-black">
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/5mHce7705LI" title="Predator Preview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+        </div>
+        <div class="bg-[#0d0d11] border border-[#1f1f27] rounded-2xl p-5">
+          <h3 class="text-sm font-semibold text-zinc-200 mb-3">Predator 1987 Homage</h3>
+          <div class="aspect-video w-full overflow-hidden rounded-xl border border-[#1f1f27] bg-black">
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/ZB0ctvHkCh8" title="Predator 1987 Homage" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+        </div>
+        <div class="bg-[#0d0d11] border border-[#1f1f27] rounded-2xl p-5">
+          <h3 class="text-sm font-semibold text-zinc-200 mb-3">Predator Review</h3>
+          <div class="aspect-video w-full overflow-hidden rounded-xl border border-[#1f1f27] bg-black">
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/isFQwiFotVo" title="Predator Review" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+        </div>
       </div>
     </div>
 
